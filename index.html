@@ -1,0 +1,584 @@
+```html
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>PT. Dunia Jasa Nusantara</title>
+
+    <link rel="stylesheet" href="Css/index.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <!-- ================= HEADER ================= -->
+    <header class="header">
+      <div class="container nav-container">
+        <a class="logo" href="#home">
+          <img
+            src="Assets/images/djn.jpg"
+            alt="Hands cradling symbol representing care and support, logo for PT. Dunia Jasa Nusantara professional services company"
+            class="logo"
+            width="30px"
+          />
+          <div>
+            <strong>DUNIA JASA</strong>
+            <small>NUSANTARA</small>
+          </div>
+        </a>
+
+        <nav class="navbar">
+          <a href="#home">Home</a>
+          <a href="#about">Tentang Kami</a>
+          <a href="#services">Layanan</a>
+          <a href="#vision">Visi & Misi</a>
+          <a href="#quality">Kualitas</a>
+          <a href="#contact">Kontak</a>
+        </nav>
+
+        <a href="#contact" class="nav-button"> Hubungi Kami </a>
+
+        <button class="menu-toggle" aria-label="Menu">☰</button>
+      </div>
+    </header>
+
+    <!-- ================= HERO ================= -->
+    <main>
+      <!-- ================= HERO ================= -->
+      <section class="hero" id="home">
+        <!-- Video hanya sebagai background Hero -->
+        <video
+          class="hero-video"
+          autoplay
+          muted
+          loop
+          playsinline
+          poster="Assets/images/hero.jpg"
+        >
+          <source src="Assets/images/vid.mp4" type="video/mp4" />
+        </video>
+        <!-- Overlay agar tulisan mudah dibaca -->
+        <div class="hero-overlay"></div>
+        <!-- Isi Hero -->
+        <div class="container hero-content">
+          <div class="hero-text">
+            <span class="eyebrow"> PT. DUNIA JASA NUSANTARA </span>
+            <h1>
+              Solusi Profesional <span>Untuk Kebutuhan Bisnis Anda.</span>
+            </h1>
+            <p>
+              Penyedia jasa pengembangan sumber daya manusia dengan pelayanan
+              profesional, berintegritas, serta mengutamakan mutu dan
+              kepercayaan.
+            </p>
+            <div class="hero-buttons">
+              <a href="#services" class="btn btn-primary"> Lihat Layanan </a>
+              <a href="#contact" class="btn btn-outline"> Hubungi Kami </a>
+            </div>
+          </div>
+          <div class="hero-card">
+            <div class="hero-card-icon">✓</div>
+            <h3>Profesional & Berintegritas</h3>
+            <p>
+              Memberikan pelayanan terbaik untuk menciptakan kerja sama yang
+              harmonis dan berkelanjutan.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= ABOUT ================= -->
+      <section class="about section" id="about">
+        <div class="container about-grid">
+          <div class="about-image">
+            <img src="Assets/images/clin.png" alt="Layanan cleaning service" />
+          </div>
+
+          <div class="about-content">
+            <span class="section-label"> TENTANG KAMI </span>
+
+            <h2>
+              Partner Bisnis yang
+              <span>Profesional</span>
+            </h2>
+
+            <p>
+              PT. Dunia Jasa Nusantara adalah perusahaan yang bergerak di bidang
+              jasa pengembangan sumber daya manusia dan pengembangan kualitas
+              sumber daya manusia.
+            </p>
+
+            <p>
+              Kami menyediakan solusi bisnis yang inovatif kepada perusahaan
+              mitra dengan selalu mengutamakan mutu serta kepercayaan demi
+              kelangsungan bisnis yang harmonis dan berkelanjutan.
+            </p>
+
+            <div class="about-features">
+              <div class="feature">
+                <span>01</span>
+                <div>
+                  <h3>Profesional</h3>
+                  <p>
+                    Pelayanan dilakukan secara profesional sesuai kebutuhan
+                    klien.
+                  </p>
+                </div>
+              </div>
+
+              <div class="feature">
+                <span>02</span>
+                <div>
+                  <h3>Berintegritas</h3>
+                  <p>
+                    Mengutamakan kepercayaan dan hubungan bisnis yang
+                    berkelanjutan.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= SERVICES ================= -->
+      <section class="services section" id="services">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <span class="section-label"> OUR SERVICE </span>
+
+              <h2>
+                Layanan untuk
+                <span>Berbagai Kebutuhan</span>
+              </h2>
+            </div>
+
+            <p>
+              Kami menyediakan berbagai layanan untuk membantu perusahaan dalam
+              memenuhi kebutuhan operasional dan sumber daya manusia.
+            </p>
+          </div>
+
+          <div class="service-grid">
+            <article class="service-card">
+              <span class="service-number">01</span>
+              <div class="service-icon">✦</div>
+              <h3>Cleaning Service</h3>
+              <p>
+                Jasa pemeliharaan kebersihan untuk menciptakan lingkungan kerja
+                yang bersih dan nyaman.
+              </p>
+            </article>
+
+            <article class="service-card">
+              <span class="service-number">02</span>
+              <div class="service-icon">▣</div>
+              <h3>General Trading</h3>
+              <p>
+                Penyediaan kebutuhan produk dan perlengkapan pendukung
+                operasional perusahaan.
+              </p>
+            </article>
+
+            <article class="service-card">
+              <span class="service-number">03</span>
+              <div class="service-icon">♧</div>
+              <h3>Gardening & Landscaping</h3>
+              <p>
+                Perawatan taman dan landscaping untuk menjaga lingkungan tetap
+                nyaman dan terawat.
+              </p>
+            </article>
+
+            <article class="service-card">
+              <span class="service-number">04</span>
+              <div class="service-icon">◉</div>
+              <h3>Office Boy / Girl</h3>
+              <p>
+                Penyediaan tenaga kerja untuk membantu kebutuhan operasional
+                kantor.
+              </p>
+            </article>
+
+            <article class="service-card">
+              <span class="service-number">05</span>
+              <div class="service-icon">◇</div>
+              <h3>Pest Control</h3>
+              <p>
+                Layanan pengendalian hama untuk mendukung lingkungan kerja yang
+                sehat dan nyaman.
+              </p>
+            </article>
+
+            <article class="service-card">
+              <span class="service-number">06</span>
+              <div class="service-icon">➜</div>
+              <h3>Driver</h3>
+              <p>
+                Penyediaan tenaga driver untuk mendukung kebutuhan operasional
+                perusahaan.
+              </p>
+            </article>
+
+            <article class="service-card">
+              <span class="service-number">07</span>
+              <div class="service-icon">◎</div>
+              <h3>Consultant Management</h3>
+              <p>
+                Pemagangan, helper/packing, receptionist dan kebutuhan tenaga
+                kerja lainnya.
+              </p>
+            </article>
+
+            <article class="service-card">
+              <span class="service-number">08</span>
+              <div class="service-icon">⚙</div>
+              <h3>Maintenance Building</h3>
+              <p>Maintenance building, fabrikasi dan AC service.</p>
+            </article>
+
+            <article class="service-card">
+              <span class="service-number">09</span>
+              <div class="service-icon">+</div>
+              <h3>One Of Job Service</h3>
+              <p>Layanan pekerjaan khusus sesuai kebutuhan perusahaan.</p>
+            </article>
+
+            <article class="service-card">
+              <span class="service-number">10</span>
+              <div class="service-icon">▤</div>
+              <h3>General Trading & Support</h3>
+              <p>Layanan perdagangan umum dan berbagai kebutuhan pendukung.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= VISION MISSION ================= -->
+      <section class="vision section" id="vision">
+        <div class="container">
+          <div class="section-heading centered">
+            <span class="section-label"> VISI & MISI </span>
+
+            <h2>
+              Membangun Masa Depan
+              <span>Bersama</span>
+            </h2>
+          </div>
+
+          <div class="vision-grid">
+            <div class="vision-card">
+              <div class="big-number">01</div>
+
+              <h3>Visi</h3>
+
+              <p>
+                Menjadi perusahaan penyedia sumber daya manusia yang profesional
+                dan berintegritas dalam menciptakan kerja sama yang saling
+                menguntungkan.
+              </p>
+            </div>
+
+            <div class="mission-card">
+              <div class="big-number">02</div>
+
+              <h3>Misi</h3>
+
+              <ul>
+                <li>
+                  Mengelola dan memenuhi kebutuhan tenaga kerja serta jasa
+                  rekrutmen di beberapa bidang usaha.
+                </li>
+
+                <li>
+                  Menciptakan peluang usaha yang strategis untuk menyerap tenaga
+                  kerja yang kompeten.
+                </li>
+
+                <li>
+                  Menjamin dan terus meningkatkan kesejahteraan karyawan untuk
+                  meningkatkan profesionalisme dan etos kerja.
+                </li>
+
+                <li>
+                  Tumbuh dan berkembang melalui kepuasan pelanggan, klien dan
+                  seluruh stakeholder.
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= CLEANING SYSTEM ================= -->
+      <section class="cleaning-system section">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <span class="section-label"> CLEANING SYSTEM </span>
+
+              <h2>
+                Sistem Kerja yang
+                <span>Terstruktur</span>
+              </h2>
+            </div>
+
+            <p>
+              Setiap pekerjaan didukung oleh sistem pengelolaan yang sistematis
+              untuk menjaga kualitas pelayanan.
+            </p>
+          </div>
+
+          <div class="system-grid">
+            <div class="system-item">
+              <span>01</span>
+              <h3>Sumber Daya Manusia</h3>
+              <p>
+                Seleksi, perekrutan, training, sistem gaji, jam kerja, THR dan
+                program BPJS.
+              </p>
+            </div>
+
+            <div class="system-item">
+              <span>02</span>
+              <h3>Material & Peralatan</h3>
+              <p>
+                Penentuan jenis dan jumlah kebutuhan melalui survey lapangan
+                serta perhitungan biaya.
+              </p>
+            </div>
+
+            <div class="system-item">
+              <span>03</span>
+              <h3>Prosedur Cleaning</h3>
+              <p>Pelatihan sistem cleaning sesuai dengan standard SOP.</p>
+            </div>
+
+            <div class="system-item">
+              <span>04</span>
+              <h3>Cleaning Program</h3>
+              <p>
+                Master cleaning program, monthly cleaning, weekly cleaning dan
+                daily activity.
+              </p>
+            </div>
+
+            <div class="system-item">
+              <span>05</span>
+              <h3>Jaminan Kualitas</h3>
+              <p>
+                Briefing, pengawasan, audit, inspeksi, evaluasi dan tindakan
+                koreksi.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= QUALITY ================= -->
+      <section class="quality section" id="quality">
+        <div class="container quality-grid">
+          <div class="quality-content">
+            <span class="section-label"> QUALITY ASSURANCE </span>
+
+            <h2>
+              Kualitas adalah
+              <span>Prioritas Kami</span>
+            </h2>
+
+            <p>
+              Team kami telah dilengkapi dengan pelatihan sesuai kebutuhan
+              customer. Kami memastikan adanya pengendalian prosedur kerja dan
+              pengawasan untuk mencegah kecelakaan sesuai standar K3L / HSE.
+            </p>
+
+            <p>
+              Seluruh layanan juga dilaksanakan sesuai dengan norma hukum
+              ketenagakerjaan yang berlaku.
+            </p>
+
+            <a href="#contact" class="btn btn-primary">
+              Konsultasikan Kebutuhan
+            </a>
+          </div>
+
+          <div class="quality-list">
+            <div class="quality-item">
+              <span>✓</span>
+              <div>
+                <h3>Briefing & Koordinasi</h3>
+                <p>Koordinasi team sebelum pekerjaan.</p>
+              </div>
+            </div>
+
+            <div class="quality-item">
+              <span>✓</span>
+              <div>
+                <h3>Pengawasan</h3>
+                <p>Pengawasan implementasi prosedur kerja.</p>
+              </div>
+            </div>
+
+            <div class="quality-item">
+              <span>✓</span>
+              <div>
+                <h3>Audit & Inspeksi</h3>
+                <p>Pemeriksaan kualitas hasil kerja.</p>
+              </div>
+            </div>
+
+            <div class="quality-item">
+              <span>✓</span>
+              <div>
+                <h3>Evaluasi</h3>
+                <p>Evaluasi kualitas pelayanan dan hasil kerja.</p>
+              </div>
+            </div>
+
+            <div class="quality-item">
+              <span>✓</span>
+              <div>
+                <h3>Tindakan Koreksi</h3>
+                <p>Analisis dan tindakan koreksi terhadap hasil evaluasi.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= PRODUCTS ================= -->
+      <section class="products section">
+        <div class="container">
+          <div class="section-heading centered">
+            <span class="section-label"> SUPPORT & PRODUCTS </span>
+
+            <h2>
+              Peralatan & Produk
+              <span>Kebersihan</span>
+            </h2>
+
+            <p>
+              Kami juga menyediakan berbagai produk dan alat pendukung kebutuhan
+              cleaning service.
+            </p>
+          </div>
+
+          <div class="product-list">
+            <div class="product-tag">Mesin Poles</div>
+
+            <div class="product-tag">Scrubber</div>
+
+            <div class="product-tag">Vacuum Cleaner</div>
+
+            <div class="product-tag">Tempat Sampah</div>
+
+            <div class="product-tag">Janitor & Trolley</div>
+
+            <div class="product-tag">High Pressure Cleaner</div>
+
+            <div class="product-tag">Karpet & Keset</div>
+
+            <div class="product-tag">Alat Pel</div>
+
+            <div class="product-tag">Pembersih Lantai</div>
+
+            <div class="product-tag">Cleaning Chemical</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= CTA ================= -->
+      <section class="cta">
+        <div class="container cta-content">
+          <div>
+            <span class="section-label"> LET'S WORK TOGETHER </span>
+
+            <h2>Mari Bangun Kerja Sama yang <span>Berkelanjutan.</span></h2>
+          </div>
+
+          <a href="#contact" class="btn btn-light"> Hubungi Kami → </a>
+        </div>
+      </section>
+
+      <!-- ================= CONTACT ================= -->
+      <section class="contact section" id="contact">
+        <div class="container contact-grid">
+          <div>
+            <span class="section-label"> CONTACT US </span>
+
+            <h2>
+              Mari Terhubung
+              <span>Dengan Kami</span>
+            </h2>
+
+            <p>
+              Hubungi PT. Dunia Jasa Nusantara untuk kebutuhan jasa dan solusi
+              bisnis perusahaan Anda.
+            </p>
+          </div>
+
+          <div class="contact-info">
+            <div class="contact-item">
+              <span>ADDRESS</span>
+              <p>
+                Jl. Komp. DPR-RI Pribadi Blk. A No.42, RW.1, Joglo, Kec.
+                Kembangan, Kota Jakarta Barat, Daerah Khusus Ibukota Jakarta
+                11640
+              </p>
+            </div>
+
+            <div class="contact-item">
+              <span>TELEPHONE</span>
+              <p>(021) 21266750</p>
+            </div>
+
+            <div class="contact-item">
+              <span>EMAIL</span>
+              <p>duniajasanusantara@gmail.com</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer">
+      <div class="container footer-content">
+        <div class="logo footer-logo">
+          <span>DJN</span>
+          <div>
+            <strong>DUNIA JASA</strong>
+            <small>NUSANTARA</small>
+          </div>
+        </div>
+
+        <p>© 2026 PT. Dunia Jasa Nusantara. All Rights Reserved.</p>
+      </div>
+    </footer>
+
+    <!-- ================= JAVASCRIPT ================= -->
+    <script>
+      const menuToggle = document.querySelector(".menu-toggle");
+      const navbar = document.querySelector(".navbar");
+
+      menuToggle.addEventListener("click", () => {
+        navbar.classList.toggle("active");
+      });
+
+      document.querySelectorAll(".navbar a").forEach((link) => {
+        link.addEventListener("click", () => {
+          navbar.classList.remove("active");
+        });
+      });
+    </script>
+  </body>
+</html>
+```
